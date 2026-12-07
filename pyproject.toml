@@ -1,0 +1,16 @@
+[project]
+name = "typingtest"
+version = "1.0.0"
+description = "终端打字测试，支持 English 和中文"
+readme = "README.md"
+requires-python = ">=3.10"
+
+[project.scripts]
+typingtest = "typingtest.ui:main"
+
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+include = ["typingtest*"]
